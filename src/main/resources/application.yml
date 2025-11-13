@@ -14,7 +14,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/curso-database?allowPublicKeyRetrieval=true&useSSL=false
     username: curso-dev
-    password: urso-dev
+    password: curso-dev
     drive-class-name: com.mysql.cj.jdbc.Driver
 
   flyaway:

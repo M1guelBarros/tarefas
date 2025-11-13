@@ -1,7 +1,6 @@
 package pt.com.tarefas.mapper;
 
 import org.mapstruct.Mapper;
-import org.mapstruct.Mapping;
 import org.mapstruct.ReportingPolicy;
 import pt.com.tarefas.dto.UtilizadorDTO;
 import pt.com.tarefas.entity.Utilizador;

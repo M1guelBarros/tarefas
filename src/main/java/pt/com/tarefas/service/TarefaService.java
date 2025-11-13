@@ -36,7 +36,6 @@ public class TarefaService {
 
     public TarefaDTO adicionarTarefa(TarefaDTO tarefa) {
         Tarefa tarefaEntity = tarefaMapper.toEntity(tarefa);
-
         List<Utilizador> utilizadoresConvidados = utilizadorService.convidadoExistente(tarefa.getConvidados());
         List<Convidado> convidados = utilizadoresConvidados.stream()
                 .map(utilizador -> new Convidado(tarefaEntity, utilizador))

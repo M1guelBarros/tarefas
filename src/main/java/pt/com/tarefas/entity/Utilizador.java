@@ -2,11 +2,13 @@ package pt.com.tarefas.entity;
 
 import jakarta.persistence.*;
 import lombok.Data;
-
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
 import java.util.List;
 
 @Data
-
+@AllArgsConstructor
+@NoArgsConstructor
 @Entity(name = "utilizador")
 @Table(name = "utilizador")
 
@@ -20,9 +22,9 @@ public class Utilizador {
     private String telefone;
 
     @OneToMany(mappedBy = "utilizador")
-    public List<Convidado> convites;
+    private List<Convidado> convites;
 
     @OneToMany(mappedBy = "criador")
-    public List<Tarefa> tarefasCriadas;
+    private List<Tarefa> tarefasCriadas;
 
 }

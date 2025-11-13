@@ -1,13 +1,11 @@
 package pt.com.tarefas.entity;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
+import lombok.Data;
 import java.time.LocalDateTime;
 import java.util.List;
 
-@Getter
-@Setter
+@Data
 @Entity
 @Table(name = "tarefa")
 
@@ -27,10 +25,10 @@ public class Tarefa {
 
 
     @ManyToOne
-    @JoinColumn(name = "criadorId")
+    @JoinColumn
     private Utilizador criador;
 
-    @OneToMany(mappedBy = "tarefa")
-    public List<Convidado> convidados;
+    @OneToMany(mappedBy = "tarefa", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<Convidado> convidados;
 
 }

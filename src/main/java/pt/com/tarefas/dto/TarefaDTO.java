@@ -20,7 +20,7 @@ public class TarefaDTO {
     @Size(min = 5, max = 25, message = "Min caracteres 5 e Max 25")
     private String titulo;
 
-    @NotBlank(message = "Descrição é obrigatorio")
+    @NotBlank(message = "Descrição é obrigatoria")
     private String descricao;
 
     @NotBlank(message = "Local é obrigatório")
@@ -32,7 +32,7 @@ public class TarefaDTO {
     @NotNull(message = "Lista de Convidados não pode ser vazia")
     private List<String> convidados;
 
-    @NotNull(message = "Tem que haver um Criador")
+    @NotNull
     private UtilizadorDTO criador;
 
 }

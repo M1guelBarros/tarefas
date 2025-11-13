@@ -15,6 +15,7 @@ import pt.com.tarefas.repository.ConvidadoRepository;
 import pt.com.tarefas.repository.UtilizadorRepository;
 
 import java.util.List;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.stream.Collectors;
 

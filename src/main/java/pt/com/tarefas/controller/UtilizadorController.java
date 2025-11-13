@@ -20,6 +20,12 @@ public class UtilizadorController {
     @Autowired
     private UtilizadorService utilizadorService;
 
+
+    @GetMapping
+    public ResponseEntity<List<UtilizadorDTO>> recuperarUtilizador() {
+        return ResponseEntity.status(HttpStatus.OK).body(utilizadorService.recuperarUtilizadores());
+    }
+
     @PostMapping
     public ResponseEntity<UtilizadorDTO> registarUtilizador(@Valid @RequestBody UtilizadorDTO utilizadorDTO) {
         return ResponseEntity.status(HttpStatus.CREATED).body(utilizadorService.adicionarUtilizador(utilizadorDTO));

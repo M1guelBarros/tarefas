@@ -5,12 +5,13 @@ import lombok.*;
 
 
 @Data
-@Entity(name = "convidado")
-@Table(name = "convidado")
+@Entity(name = "convidados")
+@Table(name = "convidados")
 @RequiredArgsConstructor
 @NoArgsConstructor
 
 public class Convidado {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -18,12 +19,12 @@ public class Convidado {
 
     @NonNull
     @ManyToOne
-    @JoinColumn(name = "tarefaId")
+    @JoinColumn
     private Tarefa tarefa;
 
     @NonNull
     @ManyToOne
-    @JoinColumn(name = "utilizadorId")
+    @JoinColumn
     private Utilizador utilizador;
 
 
